@@ -1,5 +1,6 @@
 class Solution {
     public String trafficSignal(int timer) {
+        //By using conditional statement
         if(timer == 0){
             return "Green";
         }
