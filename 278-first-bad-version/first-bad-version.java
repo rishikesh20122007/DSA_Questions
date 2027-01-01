@@ -2,7 +2,6 @@
       boolean isBadVersion(int version); */
 
 public class Solution extends VersionControl {
-
     //applying binary search algorithm
     public int firstBadVersion(int n) {
         int lo = 1;
@@ -10,7 +9,6 @@ public class Solution extends VersionControl {
 
         while(lo < hi){
             int mid = lo + (hi - lo)/2;
-
             if(isBadVersion(mid)){
                 hi = mid;
             }   
@@ -18,7 +16,6 @@ public class Solution extends VersionControl {
                 lo = mid + 1;
             }
         }
-
         //returing the loweset value after all iteration
         return lo;
     }
